@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Nexthread🧵</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <nav class="navbar navbar-expand-md navbar-dark">
+      <div class="container">
+        <a class="navbar-brand logo" href="index.html">Nexthread</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="sobre.html" class="nav-link">Comunidades</a></li>
+            <li class="nav-item"><a href="contato.html" class="nav-link active">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro-pagina">
+      <div class="container">
+        <h1>Entrar na comunidade</h1>
+        <p>Crie seu usuário em dois cliques ou fale direto com os moderadores se tiver algum erro.</p>
+      </div>
+    </section>
+
+    <section class="container contato my-5">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="form-conta card p-4">
+            <h2>Criar conta</h2>
+            <form action="#" method="post">
+              <div class="mb-3">
+                <label for="email" class="form-label">Seu e-mail</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="nome@exemplo.com" required>
+              </div>
+              <div class="mb-3">
+                <label for="senha" class="form-label">Senha secreta</label>
+                <input type="password" class="form-control" id="senha" name="senha" placeholder="No mínimo 8 digitos" minlength="8" required>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Cadastrar agora</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="info-contato card p-4 h-100">
+            <h3>Precisa de ajuda?</h3>
+            <p>
+              Teve problemas pra entrar, quer sugerir uma nova categoria ou reportar algum usuário? Manda um e-mail pro suporte do fórum:
+            </p>
+            <a class="btn btn-outline-primary email-destaque mt-2" href="mailto:equipe@nexthread.com">equipe@nexthread.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container text-center text-md-start">
+      <span>© 2026 Nexthread - Feito pela comunidade.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
