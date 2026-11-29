@@ -1,42 +1,34 @@
 body {
-  background-color: #eef1fb;
-  background-image: radial-gradient(#b7bee8 1px, transparent 1.3px);
+  background-color: #f5effd;
+  background-image: radial-gradient(#cdb4ee 1px, transparent 1.3px);
   background-size: 20px 20px;
-  color: #17173a;
-}
-
-h2::after {
-  content: "";
-  display: block;
-  width: 60px;
-  margin-top: 6px;
-  border-top: 3px dashed #e23e6b;
+  color: #2a104d;
 }
 
 .cabecalho {
-  background: #17173a;
-  border-bottom: 3px solid #e23e6b;
+  background: #2a104d;
+  border-bottom: 3px solid #c681fc;
 }
 
-.logo {
-  color: #fff;
-  font-weight: 700;
-  font-size: 1.4rem;
+.logo img {
+  display: block;
+  width: auto;
+  height: 72px;
 }
 
 .nav-link.active,
 .nav-link:hover {
-  text-decoration: underline wavy #e23e6b;
+  text-decoration: underline wavy #c681fc;
   text-underline-offset: 6px;
 }
 
 .hero,
 .intro-pagina {
-  background-color: #17173a;
-  background-image: radial-gradient(#3a3a72 1px, transparent 1.3px);
+  background-color: #2a104d;
+  background-image: radial-gradient(#5b3591 1px, transparent 1.3px);
   background-size: 20px 20px;
   color: #fff;
-  border-bottom: 4px dashed #e23e6b;
+  border-bottom: 4px dashed #c681fc;
 }
 
 .hero {
@@ -48,37 +40,42 @@ h2::after {
 }
 
 .btn-primary {
-  --bs-btn-bg: #e23e6b;
-  --bs-btn-border-color: #e23e6b;
-  --bs-btn-hover-bg: #17173a;
-  --bs-btn-hover-border-color: #17173a;
-  --bs-btn-active-bg: #17173a;
-  --bs-btn-active-border-color: #17173a;
+  --bs-btn-focus-shadow-rgb: 198, 129, 252;
+  --bs-btn-bg: #7e22ce;
+  --bs-btn-border-color: #7e22ce;
+  --bs-btn-hover-bg: #2a104d;
+  --bs-btn-hover-border-color: #2a104d;
+  --bs-btn-active-bg: #2a104d;
+  --bs-btn-active-border-color: #2a104d;
   border-radius: 50px;
 }
 
 .btn-outline-primary {
-  --bs-btn-color: #e23e6b;
-  --bs-btn-border-color: #e23e6b;
-  --bs-btn-hover-bg: #e23e6b;
-  --bs-btn-hover-border-color: #e23e6b;
-  --bs-btn-active-bg: #e23e6b;
-  --bs-btn-active-border-color: #e23e6b;
+  --bs-btn-focus-shadow-rgb: 198, 129, 252;
+  --bs-btn-color: #7e22ce;
+  --bs-btn-border-color: #7e22ce;
+  --bs-btn-hover-bg: #7e22ce;
+  --bs-btn-hover-border-color: #7e22ce;
+  --bs-btn-active-bg: #7e22ce;
+  --bs-btn-active-border-color: #7e22ce;
   border-radius: 50px;
 }
 
-.btn-light,
-.btn-outline-light {
+.btn-light {
+  --bs-btn-color: #2a104d;
+  --bs-btn-bg: #f5effd;
+  --bs-btn-border-color: #f5effd;
+  --bs-btn-hover-color: #2a104d;
+  --bs-btn-hover-bg: #e4cffc;
+  --bs-btn-hover-border-color: #e4cffc;
   border-radius: 50px;
 }
 
 .card {
-  border: 2px dashed #b7bee8;
+  --bs-card-color: #2a104d;
+  color: #2a104d;
+  border: 2px dashed #cdb4ee;
   border-radius: 16px;
-}
-
-.box-destaque {
-  border-left: 6px solid #e23e6b;
 }
 
 .card-comunidade {
@@ -88,13 +85,13 @@ h2::after {
 }
 
 .card-comunidade:hover {
-  border-color: #e23e6b;
+  border-color: #c681fc;
   transform: translateY(-3px);
 }
 
-.emoji {
+.icone-comunidade {
   font-size: 2.5rem;
-  display: inline-block;
+  color: #8b2fe0;
   margin-bottom: 5px;
 }
 
@@ -103,22 +100,30 @@ h2::after {
   overflow: hidden;
 }
 
-.slide-a { background: #17173a; }
-.slide-b { background: #c22b58; }
-.slide-c { background: #2d3a8c; }
+.slide-a { background: #2a104d; }
+.slide-b { background: #6b21a8; }
+.slide-c { background: #4c1d95; }
 
 .accordion {
-  --bs-accordion-border-color: #b7bee8;
-  --bs-accordion-active-bg: #ffe8ef;
-  --bs-accordion-active-color: #17173a;
-  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(226, 62, 107, 0.25);
+  --bs-accordion-color: #2a104d;
+  --bs-accordion-btn-color: #2a104d;
+  --bs-accordion-border-color: #cdb4ee;
+  --bs-accordion-active-bg: #eddcff;
+  --bs-accordion-active-color: #2a104d;
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(198, 129, 252, 0.45);
 }
 
 .form-control:focus {
-  border-color: #e23e6b;
-  box-shadow: 0 0 0 0.2rem rgba(226, 62, 107, 0.25);
+  border-color: #c681fc;
+  box-shadow: 0 0 0 0.2rem rgba(198, 129, 252, 0.45);
 }
 
+.rodape {
+  background-color: #2a104d;
+  color: #ffffff;
+  padding: 22px 0;
+  border-top: 3px solid #c681fc;
+}
 .rodape {
   background-color: #17173a;
   color: #ffffff;
